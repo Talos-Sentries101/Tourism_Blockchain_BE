@@ -151,28 +151,3 @@ npm run dev
 ```bash
 npm start
 ```
-
-### Environment Variables
-Ensure all required environment variables are set for production deployment.
-
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests if applicable
-5. Submit a pull request
-
-## License
-
-MIT License - see LICENSE file for details.
-
-## Support
-
-For support and questions:
-- Create an issue in the repository
-- Contact the development team
-
----
-
-**Note**: This platform handles sensitive personal and location data. Ensure compliance with local privacy laws and regulations when deploying.
