@@ -1,0 +1,57 @@
+{
+  "name": "digital-tourist-id-platform",
+  "version": "1.0.0",
+  "description": "Solana blockchain-based digital tourist ID generation and tracking platform",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/",
+    "lint:fix": "eslint src/ --fix"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "latest",
+    "@solana/spl-token": "latest",
+    "@solana/web3.js": "latest",
+    "@supabase/supabase-js": "latest",
+    "bcryptjs": "latest",
+    "compression": "latest",
+    "cors": "latest",
+    "crypto-js": "latest",
+    "date-fns": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "geofence-js": "latest",
+    "helmet": "latest",
+    "joi": "latest",
+    "jsonwebtoken": "latest",
+    "morgan": "latest",
+    "multer": "latest",
+    "nodemailer": "latest",
+    "twilio": "latest",
+    "uuid": "latest",
+    "winston": "latest",
+    "ws": "latest"
+  },
+  "devDependencies": {
+    "nodemon": "latest",
+    "jest": "latest",
+    "supertest": "latest",
+    "eslint": "latest"
+  },
+  "keywords": [
+    "solana",
+    "blockchain",
+    "tourist",
+    "tracking",
+    "safety",
+    "digital-id"
+  ],
+  "author": "Digital Tourist ID Platform",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
